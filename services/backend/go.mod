@@ -7,7 +7,7 @@ require (
 	github.com/mattn/go-sqlite3 v1.14.22
 )
 
-require golang.org/x/net v0.21.0 // indirect
+require golang.org/x/net v0.23.0 // indirect
 
 require (
 	github.com/gofrs/uuid v4.4.0+incompatible
