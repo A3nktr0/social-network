@@ -1,0 +1,49 @@
+ body {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     height: 100vh;
+     background-color: #f2f2f2;
+ }
+
+ form {
+     width: 300px;
+     padding: 20px;
+     background-color: #fff;
+     border-radius: 5px;
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+ }
+
+ label {
+     display: block;
+     margin-bottom: 10px;
+ }
+
+ input[type="email"],
+ input[type="password"] {
+     width: 90%;
+     padding: 10px;
+     margin: auto;
+     margin-bottom: 20px;
+     border: 1px solid #ccc;
+     border-radius: 5px;
+ }
+
+ input[type="submit"] {
+     width: 100%;
+     padding: 10px;
+     background-color: rgb(150, 37, 198);
+     color: #fff;
+     border: none;
+     border-radius: 5px;
+     cursor: pointer;
+ }
+
+ input[type="submit"]:hover {
+     background-color: rgba(101, 2, 144, 0.8);
+ }
+
+ #error-message {
+     color: red;
+     margin-bottom: 20px;
+ }

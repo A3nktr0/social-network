@@ -1,0 +1,6 @@
+CREATE Table IF NOT EXISTS sessions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    uuid TEXT NOT NULL,
+    token TEXT NOT NULL,
+    end_life DATETIME NOT NULL
+);
